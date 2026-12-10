@@ -1,2 +1,2 @@
 # DevOps-
-A repo for my devops practices
+A repo for my devops practice
